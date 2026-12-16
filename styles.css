@@ -240,3 +240,98 @@ input::placeholder {
     margin: auto;
   }
 }
+/* ONYX — Apple Music inspired design */
+
+:root {
+  --accent: #fa233b;
+  --bg: #090909;
+  --card: #1c1c1e;
+  --text: #ffffff;
+  --muted: #98989f;
+}
+
+body {
+  background: var(--bg) !important;
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont,
+    "SF Pro Display", sans-serif;
+}
+
+main {
+  padding: 22px 18px 110px;
+}
+
+.local-music {
+  width: 100%;
+}
+
+.local-music h2 {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 5px;
+}
+
+.local-music p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.file-button {
+  display: block;
+  background: var(--accent);
+  color: white;
+  padding: 16px;
+  text-align: center;
+  border-radius: 15px;
+  font-weight: 700;
+  margin: 24px 0;
+  cursor: pointer;
+}
+
+.music-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 17px;
+  margin: 9px 0;
+  border: 0;
+  border-radius: 13px;
+  background: var(--card);
+  color: white;
+  font-size: 15px;
+}
+
+.player {
+  position: fixed;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
+  padding: 16px;
+  background: rgba(38, 38, 40, .94);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid #ffffff20;
+  border-radius: 20px;
+  z-index: 100;
+}
+
+#trackName {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#audioPlayer {
+  width: 100%;
+  height: 38px;
+  accent-color: var(--accent);
+}
+
+.navigation {
+  background: rgba(25, 25, 27, .95);
+  backdrop-filter: blur(20px);
+}
