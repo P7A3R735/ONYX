@@ -63,11 +63,12 @@ document.getElementById("searchButton")
         format: "json",
         limit: "15",
         search: query,
+        typ:"single albumtrack",
         audioformat: "mp31"
       })
     );
 
-    const data = await response.json();
+    const data = await response.json();console.log(data.headers);
 
     results.innerHTML = "";
 
