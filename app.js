@@ -59,7 +59,7 @@ document.getElementById("searchButton")
     const response = await fetch(
       "https://api.jamendo.com/v3.0/tracks/?" +
       new URLSearchParams({
-        client_id: "YOUR_JAMENDO_CLIENT_ID",
+        client_id: "709fa152",
         format: "json",
         limit: "15",
         search: query,
