@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <title>ONYX — Music</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">ONYX<span>®</span></div>
+    <button class="profile">●</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">YOUR SOUND. YOUR SPACE.</p>
+      <h1>Музыка<br><span>в твоём ритме.</span></h1>
+      <p>Открой для себя новое звучание.</p>
+      <button class="discover" onclick="showSearch()">Найти музыку ↗</button>
+    </section>
+
+    <section>
+      <h2>Твоя музыка</h2>
+      <div id="tracks" class="tracks">
+        <div class="empty">Здесь появятся твои треки.</div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="navigation">
+    <button onclick="showHome()">⌂<small>Главная</small></button>
+    <button onclick="showSearch()">⌕<small>Поиск</small></button>
+    <button onclick="showLibrary()">▤<small>Библиотека</small></button>
+    <button onclick="showPlayer()">♫<small>Плеер</small></button>
+  </nav>
+
+  <script>
+    function showHome() {
+      document.querySelector("h1").innerHTML =
+        "Музыка<br><span>в твоём ритме.</span>";
+    }
+
+    function showSearch() {
+      document.querySelector("h1").innerHTML =
+        "Найди свой<br><span>звук.</span>";
+    }
+
+    function showLibrary() {
+      document.querySelector("h1").innerHTML =
+        "Твоя<br><span>библиотека.</span>";
+    }
+
+    function showPlayer() {
+      document.querySelector("h1").innerHTML =
+        "Звучание<br><span>ONYX.</span>";
+    }
+  </script>
+</body>
+</html>
